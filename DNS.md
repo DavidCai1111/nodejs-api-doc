@@ -64,7 +64,7 @@ dns.resolve4('www.google.com', function (err, addresses) {
 }
 ```
 
-回调函数有参数（err, address, family）。`address`是IPv4或IPv6地址字符串。`family`是`adress`的协议族，即`4`或`6`。
+回调函数有参数（err, address, family）。`address`是IPv4或IPv6地址字符串。`family`是`address`的协议族，即`4`或`6`。
 
 如果`options`的所有参数都被设置，那么参数转变为（err, addresses），`addresses`是一个地址和协议族数组。
 
